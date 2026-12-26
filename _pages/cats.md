@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Cats
+meta_description: Photos of Minnie Cui’s cats.
 permalink: /cats/
 nav: true
 nav_order: 3

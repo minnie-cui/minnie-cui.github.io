@@ -3,6 +3,7 @@ layout: page
 permalink: /research/
 title: Research
 description: Household finance · Industrial organization
+meta_description: Working papers and data by Minnie Cui, University of Wisconsin–Madison, on consumer credit, online sports betting, and formula instruments.
 nav: true
 nav_order: 1
 ---
