@@ -402,6 +402,7 @@ a.site-button,
   background-color: var(--global-bg-color);
 
   &:not(:focus) {
+    opacity: 0; // also out of sight when a visitor pulls the page down past its top
     transform: translateY(-200%);
   }
 }
