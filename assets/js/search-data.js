@@ -4,63 +4,44 @@ const ninja = document.querySelector('ninja-keys');
 // add the home and posts menu items
 ninja.data = [{
     id: "nav-about",
-    title: "about",
+    title: "About",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-cv",
-          title: "cv",
-          description: "Last updated June 2026",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
-        },{id: "nav-research",
-          title: "research",
-          description: "publications in reversed chronological order",
+  },{id: "nav-research",
+          title: "Research",
+          description: "Household finance · Industrial organization",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
           },
-        },{id: "nav-news",
-          title: "news",
-          description: "news in reversed chronological order",
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Last updated December 2026",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/news/";
+            window.location.href = "/cv/";
           },
-        },{id: "dropdown-canadian-daily-climate",
-              title: "Canadian Daily Climate",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "https://github.com/minnzc/Canada_Daily_Climate";
-              },
-            },{id: "dropdown-canada-covid-19-dashboard",
-              title: "Canada COVID-19 Dashboard",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "https://mhcui.shinyapps.io/Canada_COVID/";
-              },
-            },{id: "news-i-received-the-canadian-economics-association-best-undergraduate-paper-award",
+        },{id: "news-i-received-the-canadian-economics-association-best-undergraduate-paper-award",
           title: 'I received the Canadian Economics Association Best Undergraduate Paper Award!',
           description: "",
           section: "News",},{id: "news-i-received-the-boc-master-s-scholarship-for-women-in-economics",
           title: 'I received the BoC Master’s Scholarship for Women in Economics!',
           description: "",
-          section: "News",},{id: "news-i-m-proud-to-announce-that-i-will-be-a-recipient-of-the-sshrc-doctoral-fellowship",
-          title: 'I’m proud to announce that I will be a recipient of the SSHRC...',
+          section: "News",},{id: "news-i-received-an-sshrc-doctoral-fellowship",
+          title: 'I received an SSHRC Doctoral Fellowship!',
+          description: "",
+          section: "News",},{id: "news-i-received-the-young-scholars-best-paper-award-at-the-georgia-tech-atlanta-fed-household-finance-conference",
+          title: 'I received the Young Scholars Best Paper Award at the Georgia Tech–Atlanta Fed...',
+          description: "",
+          section: "News",},{id: "news-i-received-a-brattle-group-phd-candidate-award-for-outstanding-research-from-the-western-finance-association",
+          title: 'I received a Brattle Group PhD Candidate Award for Outstanding Research from the...',
+          description: "",
+          section: "News",},{id: "news-i-received-the-christensen-dissertation-fellowship-from-the-university-of-wisconsin-madison-for-2027",
+          title: 'I received the Christensen Dissertation Fellowship from the University of Wisconsin–Madison for 2027!...',
           description: "",
           section: "News",},{
-        id: 'social-cv',
-        title: 'CV',
-        section: 'Socials',
-        handler: () => {
-          window.open("/assets/pdf/cv.pdf", "_blank");
-        },
-      },{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
