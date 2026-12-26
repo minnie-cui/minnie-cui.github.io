@@ -1,6 +1,6 @@
 /*******************************************************************************
- * The look of the home, research, CV and news pages: headings, lists with dates,
- * buttons, papers, and their small figures.
+ * The look of the home, research, CV, news and cats pages: headings, lists with dates,
+ * buttons, papers, their small figures, and the cat photos.
  ******************************************************************************/
 
 :root {
@@ -327,6 +327,34 @@ a.site-button,
 
   &.is-muted {
     background-color: var(--research-muted-mark);
+  }
+}
+
+// Cats page: rows of photos that fill the width. Within a row every photo has the same height.
+
+.collage {
+  --row: 31.5%; // the least height of a row, as a share of the width: three photos to a row
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+
+  // --shape is the width of the photo in percent of its height, set on the page
+  img,
+  video {
+    flex-grow: var(--shape);
+    width: min(100%, var(--shape) / 100 * var(--row));
+    max-width: min(100%, var(--shape) / 100 * 38rem); // a photo alone in a row stays on the screen
+    height: auto;
+    aspect-ratio: var(--shape) / 100;
+    border-radius: 0.25rem;
+    background-color: var(--research-panel);
+    object-fit: cover;
+  }
+
+  @media (max-width: 575.98px) {
+    --row: 55%; // wide photos alone, upright ones in pairs
   }
 }
 
