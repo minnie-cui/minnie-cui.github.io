@@ -29,7 +29,7 @@ latest_posts:
 I study how the design and regulation of financial products affect consumers, from credit to online betting markets.
 {: .opening-line}
 
-In 2026, I received a [Brattle Group PhD Candidate Award for Outstanding Research](https://westernfinance.org/wp-content/uploads/2026.pdf#page=13) from the Western Finance Association and won the Young Scholars Best Paper Award at the [Georgia Tech–Atlanta Fed Household Finance Conference](https://www.scheller.gatech.edu/events/household-finance-conference/files/2026-household-finance-conference-agenda.pdf#page=4).
+In 2026, I received a [Brattle Group PhD Candidate Award for Outstanding Research](https://westernfinance.org/wp-content/uploads/2026.pdf#page=13) from the Western Finance Association and won the [Young Scholars Best Paper Award](https://www.scheller.gatech.edu/events/household-finance-conference/files/2026-household-finance-conference-agenda.pdf#page=4) at the Georgia Tech–Atlanta Fed Household Finance Conference.
 
 Before the PhD, I spent four years at the Bank of Canada, where I am now an External Academic Consultant. My doctoral work has been supported by a fellowship from the [Social Sciences and Humanities Research Council of Canada](https://sshrc-crsh.canada.ca/results-resultats/recipients-recipiendaires/2021/cgs_doctoral-besc_doctorat-eng.aspx).
 
