@@ -298,6 +298,36 @@ a.site-button,
 
 // Menu and footer
 
+.navbar {
+  opacity: 1; // otherwise the page shows through the menu
+}
+
+@media (max-width: 575.98px) {
+  // The button and the menu items line up with the right edge of the page
+  .navbar-toggler {
+    margin-right: -0.75rem;
+  }
+
+  .navbar.navbar-light .navbar-nav .nav-item .nav-link {
+    padding-right: 0;
+  }
+}
+
+footer.sticky-bottom {
+  padding: 1.5rem 0;
+  color: var(--research-muted-text);
+  font-size: 0.8rem;
+
+  .container {
+    color: inherit;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}
+
 // Phones: a smaller photo beside the opening line, so the text is on the first screen
 
 @media (max-width: 575.98px) {
