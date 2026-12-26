@@ -385,6 +385,41 @@ a.site-button,
   display: block;
 }
 
+// Help for keyboards and touch screens
+
+.skip-link {
+  position: fixed;
+  z-index: 1031; // above the menu
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.4rem 1.1rem;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 0.25rem;
+  background-color: var(--global-bg-color);
+
+  &:not(:focus) {
+    transform: translateY(-200%);
+  }
+}
+
+#main {
+  scroll-margin-top: 75px;
+}
+
+@media (pointer: coarse) {
+  // The small buttons also react just above and below their border
+  .paper-buttons a.site-button,
+  .paper-buttons summary {
+    position: relative;
+
+    &::after {
+      position: absolute;
+      inset: -0.5rem 0;
+      content: "";
+    }
+  }
+}
+
 // Menu and footer
 
 .navbar {
