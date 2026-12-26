@@ -164,34 +164,6 @@ a.site-button,
   }
 }
 
-.social {
-  margin-top: 2.5rem;
-
-  .contact-icons {
-    font-size: 1.75rem;
-
-    a {
-      margin: 0 0.4rem;
-
-      .icon {
-        width: auto;
-        height: 1em;
-        margin: 0;
-        fill: var(--global-text-color);
-      }
-
-      &:hover .icon {
-        fill: var(--global-theme-color);
-      }
-    }
-  }
-
-  .contact-note {
-    color: var(--research-muted-text);
-    font-size: 0.9rem;
-  }
-}
-
 // Research page
 
 .paper {
@@ -454,6 +426,32 @@ footer.sticky-bottom {
   a {
     color: inherit;
     text-decoration: underline;
+  }
+}
+
+.social {
+  margin-bottom: 0.5rem;
+
+  .contact-icons {
+    font-size: 1.5rem;
+    line-height: 1;
+
+    a {
+      display: inline-block;
+      padding: 0.5rem;
+
+      .icon {
+        display: block;
+        width: auto;
+        height: 1em;
+        margin: 0;
+        fill: var(--global-text-color);
+      }
+
+      &:hover .icon {
+        fill: var(--global-theme-color);
+      }
+    }
   }
 }
 

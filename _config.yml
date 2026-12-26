@@ -6,8 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Minnie
 middle_name:
 last_name: Cui
-contact_note: >
-  Email is the best way to reach me!
+contact_note: # a line under the icons, for a page with "social: true"
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Minnie Cui is a PhD candidate in Economics and Finance at the University of Wisconsin–Madison, working on household finance and industrial organization.
 footer_text: >
