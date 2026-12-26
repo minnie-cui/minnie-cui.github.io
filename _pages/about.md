@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: <b>Ph.D. Candidate in Economics and Finance</b>, University of <span class="text-nowrap">Wisconsin–Madison</span><br>Household finance &middot; Industrial organization
+subtitle: <b>Ph.D. Candidate in Economics and Finance</b>, University of <span class="text-nowrap">Wisconsin–Madison</span><br>Household finance and industrial organization
 
 profile:
   align: right
@@ -10,7 +10,7 @@ profile:
   image_alt: Portrait of Minnie Cui
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>minnie.cui@wisc.edu</p>
+    <p><a href="mailto:minnie.cui@wisc.edu">minnie.cui@wisc.edu</a></p>
     <p>1180 Observatory Dr</p>
     <p>Madison, WI 53706</p>
 

@@ -108,6 +108,21 @@ a.site-button,
 // The top of the photo lines up with the top of the letters in the line beside it
 .profile {
   margin-top: 0.4rem;
+
+  &.float-right {
+    width: 27%;
+    min-width: 10.5rem; // room for the email address
+    margin-left: 2rem;
+  }
+
+  .more-info {
+    margin-top: 0.75rem;
+    font-family: inherit;
+
+    p {
+      display: block;
+    }
+  }
 }
 
 // The news starts below the photo, however short the text beside it is
@@ -115,6 +130,23 @@ a.site-button,
   clear: both;
   margin-top: 0;
   padding-top: 2.75rem;
+}
+
+.social {
+  margin-top: 2.5rem;
+
+  .contact-icons {
+    font-size: 1.75rem;
+
+    a {
+      margin: 0 0.4rem;
+    }
+  }
+
+  .contact-note {
+    color: var(--research-muted-text);
+    font-size: 0.9rem;
+  }
 }
 
 // Research page
@@ -269,15 +301,13 @@ a.site-button,
 // Phones: a smaller photo beside the opening line, so the text is on the first screen
 
 @media (max-width: 575.98px) {
-  .profile {
+  .profile.float-right {
     width: 40%;
+    min-width: 0;
+    margin-left: 1rem;
 
     .more-info {
-      font-size: 0.68rem;
-
-      p {
-        display: block;
-      }
+      font-size: min(0.85rem, 3.9vw); // the email address stays as wide as the photo
     }
   }
 
