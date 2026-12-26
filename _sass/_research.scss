@@ -106,15 +106,12 @@ a.site-button,
   }
 }
 
-// The top of the photo lines up with the top of the letters in the line beside it
-.profile {
-  margin-top: 0.4rem;
+.intro {
+  display: flow-root; // the news starts below the photo, however short the text beside it is
+}
 
-  &.float-right {
-    width: 27%;
-    min-width: 10.5rem; // room for the email address
-    margin-left: 2rem;
-  }
+.profile {
+  margin-top: 0.4rem; // the top of the photo lines up with the top of the letters beside it
 
   .more-info {
     margin-top: 0.75rem;
@@ -126,11 +123,45 @@ a.site-button,
   }
 }
 
-// The news starts below the photo, however short the text beside it is
-.profile ~ h2 {
-  clear: both;
-  margin-top: 0;
-  padding-top: 2.75rem;
+// Beside the text, the photo fills the height left above the contact details, so that the
+// last contact line ends level with the buttons
+@media (min-width: 576px) {
+  .intro {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+
+  .intro-text {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .profile.float-right {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    width: 11.8rem; // on a laptop the whole photo fits at this width
+    margin: 0.4rem 0 -0.4rem 2rem;
+
+    figure {
+      position: relative;
+      flex: 1;
+      min-height: 12rem;
+      max-height: 21rem; // in a narrow window the text gets long, the photo should not
+    }
+
+    img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .more-info {
+      margin: 0;
+    }
+  }
 }
 
 .social {
