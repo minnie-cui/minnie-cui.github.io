@@ -13,6 +13,9 @@
       {{ paper.status }}
     </p>
   {% endif %}
+  {% if paper.summary %}
+    <p class="paper-summary">{{ paper.summary }}</p>
+  {% endif %}
 
   <div class="paper-buttons">
     {% if paper.paper_url %}

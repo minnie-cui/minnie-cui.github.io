@@ -1,6 +1,7 @@
 # Every paper on the research page is listed here, in the order it appears.
 # The CV page takes its papers from this file too.
 #
+#   summary        one sentence shown under the title
 #   abstract       shown when a visitor clicks "Abstract" (same text as the long CV)
 #   awards         shown when a visitor clicks "Awards"
 #   presentations  shown when a visitor clicks "Presentations"
@@ -26,6 +27,9 @@ working_papers:
       - Western Finance Association Conference (presented by coauthor)
       - Bank of Canada
       - CEAR-RSI Household Finance Workshop
+    summary: >-
+      When lenders must get consent before raising credit limits, the borrowers who accept turn out
+      to be riskier, and lenders make smaller but more frequent increases.
     abstract: >-
       We study the trade-off between consent-based regulatory safeguards and the informational
       frictions they can amplify in credit markets. We find that requiring lenders to obtain explicit
@@ -39,6 +43,9 @@ working_papers:
   - id: chasing-losses
     title: "When Losing Raises the Stakes: Evidence from Online Sports Betting"
     paper_url:
+    summary: >-
+      In daily fantasy sports contests, entrants who fall just short of a higher prize tier wager
+      $731 more on average the following week, and the effect grows with past losses.
     abstract: >-
       The rapid growth of online gambling, prediction markets, and retail trading has raised concerns
       about financial distress among problem gamblers. Targeting policies to those most at risk is
@@ -59,6 +66,9 @@ working_papers:
       - name: Jakob R. Juergens
         url: https://jakobjuergens.com/
     paper_url:
+    summary: >-
+      By combining quasi-random variation around many thresholds, we build an instrument for
+      variables that accumulate over time and depend on a person’s own past decisions.
     abstract: >-
       We study how to identify the effects of endogenous state variables on individual decisions that
       may impact the evolution of the state itself. Our motivating design uses quasi-random assignment

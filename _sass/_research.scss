@@ -200,6 +200,11 @@ a.site-button,
   color: var(--research-muted-text);
 }
 
+.paper-summary {
+  max-width: 46rem;
+  margin: 0.25rem 0 0;
+}
+
 .paper-list {
   padding-left: 1.25rem;
 
