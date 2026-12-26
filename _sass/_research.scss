@@ -120,37 +120,29 @@ a.site-button,
 // Research page
 
 .paper {
-  display: grid;
-  align-items: start;
-  gap: 1.25rem 2.25rem;
-  padding: 1.75rem 0;
-  border-top: 1px solid var(--global-divider-color);
-  scroll-margin-top: 60px; // the fixed menu would cover the top of a linked paper
+  margin-bottom: 1.75rem;
+  scroll-margin-top: 75px; // the fixed menu would cover the top of a linked paper
 
-  @media (min-width: 768px) {
-    &.has-figure {
+  &.has-figure {
+    display: grid;
+    align-items: start;
+    gap: 1.25rem 2.25rem;
+
+    @media (min-width: 768px) {
       grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
     }
   }
 }
 
 .paper-title {
-  margin-bottom: 0.75rem;
-  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+  font-size: 1.3rem;
   font-weight: 500;
-  line-height: 1.3;
-}
-
-.paper-list {
-  padding-left: 1.25rem;
-
-  li {
-    margin-bottom: 0.5rem;
-  }
+  line-height: 1.35;
 }
 
 .paper-meta {
-  margin: -0.45rem 0 0.75rem; // closer to the title than to the buttons
+  margin: 0;
   color: var(--research-muted-text);
 }
 
