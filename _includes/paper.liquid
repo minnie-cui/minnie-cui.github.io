@@ -36,12 +36,12 @@
         </details>
       {% endif %}
 
-      {% if paper.talks %}
+      {% if paper.presentations %}
         <details class="paper-details" name="{{ paper.id }}">
-          <summary>Talks in {{ paper.talks_year }}</summary>
+          <summary>Presentations</summary>
           <ul>
-            {% for talk in paper.talks %}
-              <li>{{ talk }}</li>
+            {% for presentation in paper.presentations %}
+              <li>{{ presentation }}</li>
             {% endfor %}
           </ul>
         </details>

@@ -1,12 +1,12 @@
 # Every paper on the research page is listed here, in the order it appears.
 # The CV page takes its papers from this file too.
 #
-#   abstract   shown when a visitor clicks "Abstract" (same text as the long CV)
-#   awards     shown when a visitor clicks "Awards"
-#   talks      shown when a visitor clicks "Talks in ..." (the year is talks_year)
-#   paper_url  leave empty until the paper is ready to share. Once it is filled in,
-#              a "Read the paper" button appears.
-#   figure     name of a file in _includes/figures/, or leave out
+#   abstract       shown when a visitor clicks "Abstract" (same text as the long CV)
+#   awards         shown when a visitor clicks "Awards"
+#   presentations  shown when a visitor clicks "Presentations"
+#   paper_url      leave empty until the paper is ready to share. Once it is filled in,
+#                  a "Read the paper" button appears.
+#   figure         name of a file in _includes/figures/, or leave out
 
 working_papers:
   - id: credit-limits
@@ -19,13 +19,13 @@ working_papers:
     awards:
       - Young Scholars Best Paper Award, <a href="https://www.scheller.gatech.edu/events/household-finance-conference/files/2026-household-finance-conference-agenda.pdf#page=4">Georgia Tech–Atlanta Fed Household Finance Conference</a>, 2026
       - <a href="https://westernfinance.org/wp-content/uploads/2026.pdf#page=13">Brattle Group PhD Candidate Awards for Outstanding Research</a>, Western Finance Association, 2026
-    talks:
+    presentations:
       - Georgia Tech–Atlanta Fed Household Finance Conference
       - Canadian Economics Association Annual Conference
       - SKEMA Conference on the Industrial Organization of Financial Markets
       - Western Finance Association Conference (presented by coauthor)
+      - Bank of Canada
       - CEAR-RSI Household Finance Workshop
-    talks_year: 2026
     abstract: >-
       We study the trade-off between consent-based regulatory safeguards and the informational
       frictions they can amplify in credit markets. We find that requiring lenders to obtain explicit
