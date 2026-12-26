@@ -31,7 +31,7 @@ I study how the design and regulation of financial products affect consumers, fr
 
 In 2026, I received a [Brattle Group PhD Candidate Award for Outstanding Research](https://westernfinance.org/wp-content/uploads/2026.pdf#page=13) from the Western Finance Association and won the Young Scholars Best Paper Award at the [Georgia Tech–Atlanta Fed Household Finance Conference](https://www.scheller.gatech.edu/events/household-finance-conference/files/2026-household-finance-conference-agenda.pdf#page=4).
 
-Before the PhD, I worked at the Bank of Canada for four years, and I am still an External Academic Consultant there. My doctoral work has been supported by a fellowship from the [Social Sciences and Humanities Research Council of Canada](https://sshrc-crsh.canada.ca/results-resultats/recipients-recipiendaires/2021/cgs_doctoral-besc_doctorat-eng.aspx).
+Before the PhD, I spent four years at the Bank of Canada, where I am now an External Academic Consultant. My doctoral work has been supported by a fellowship from the [Social Sciences and Humanities Research Council of Canada](https://sshrc-crsh.canada.ca/results-resultats/recipients-recipiendaires/2021/cgs_doctoral-besc_doctorat-eng.aspx).
 
 <div class="site-buttons">
   <a class="site-button" href="{{ '/research/' | relative_url }}">Research</a>
