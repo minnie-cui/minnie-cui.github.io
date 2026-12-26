@@ -334,6 +334,10 @@ a.site-button,
   }
 }
 
+.fig-bars > .is-overall {
+  margin-bottom: 0.6rem; // apart from the groups below it
+}
+
 .fig-bar {
   flex: 0 0 auto;
   min-width: 2px;
