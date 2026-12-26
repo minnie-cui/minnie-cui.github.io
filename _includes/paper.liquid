@@ -4,52 +4,53 @@
   Buttons with the same name take turns: opening one closes the other.
 {% endcomment %}
 {% assign paper = include.paper %}
-<article class="paper mathjax_ignore{% if paper.figure %} has-figure{% endif %}" id="{{ paper.id }}">
-  <div>
-    <h3 class="paper-title">{{ paper.title }}</h3>
-    {% if paper.coauthors or paper.status %}
-      <p class="paper-meta">
-        {% if paper.coauthors %}{% include coauthors.liquid coauthors=paper.coauthors %}{% endif %}
-        {% if paper.coauthors and paper.status %}&middot;{% endif %}
-        {{ paper.status }}
-      </p>
+<article class="paper mathjax_ignore" id="{{ paper.id }}">
+  <h3 class="paper-title">{{ paper.title }}</h3>
+  {% if paper.coauthors or paper.status %}
+    <p class="paper-meta">
+      {% if paper.coauthors %}{% include coauthors.liquid coauthors=paper.coauthors %}{% endif %}
+      {% if paper.coauthors and paper.status %}&middot;{% endif %}
+      {{ paper.status }}
+    </p>
+  {% endif %}
+
+  <div class="paper-buttons">
+    {% if paper.paper_url %}
+      <a class="site-button" href="{{ paper.paper_url }}">Read the paper</a>
     {% endif %}
 
-    <div class="paper-buttons">
-      {% if paper.paper_url %}
-        <a class="site-button" href="{{ paper.paper_url }}">Read the paper</a>
-      {% endif %}
+    <details class="paper-details" name="{{ paper.id }}">
+      <summary>Abstract</summary>
+      <p>{{ paper.abstract }}</p>
+    </details>
 
+    {% if paper.figure %}
       <details class="paper-details" name="{{ paper.id }}">
-        <summary>Abstract</summary>
-        <p>{{ paper.abstract }}</p>
+        <summary>Figure</summary>
+        {% include figures/{{ paper.figure }} %}
       </details>
+    {% endif %}
 
-      {% if paper.awards %}
-        <details class="paper-details" name="{{ paper.id }}">
-          <summary>Awards</summary>
-          <ul>
-            {% for award in paper.awards %}
-              <li>{{ award }}</li>
-            {% endfor %}
-          </ul>
-        </details>
-      {% endif %}
+    {% if paper.awards %}
+      <details class="paper-details" name="{{ paper.id }}">
+        <summary>Awards</summary>
+        <ul>
+          {% for award in paper.awards %}
+            <li>{{ award }}</li>
+          {% endfor %}
+        </ul>
+      </details>
+    {% endif %}
 
-      {% if paper.presentations %}
-        <details class="paper-details" name="{{ paper.id }}">
-          <summary>Presentations</summary>
-          <ul>
-            {% for presentation in paper.presentations %}
-              <li>{{ presentation }}</li>
-            {% endfor %}
-          </ul>
-        </details>
-      {% endif %}
-    </div>
+    {% if paper.presentations %}
+      <details class="paper-details" name="{{ paper.id }}">
+        <summary>Presentations</summary>
+        <ul>
+          {% for presentation in paper.presentations %}
+            <li>{{ presentation }}</li>
+          {% endfor %}
+        </ul>
+      </details>
+    {% endif %}
   </div>
-
-  {% if paper.figure %}
-    {% include figures/{{ paper.figure }} %}
-  {% endif %}
 </article>

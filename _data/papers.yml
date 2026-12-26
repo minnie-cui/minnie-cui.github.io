@@ -6,7 +6,7 @@
 #   presentations  shown when a visitor clicks "Presentations"
 #   paper_url      leave empty until the paper is ready to share. Once it is filled in,
 #                  a "Read the paper" button appears.
-#   figure         name of a file in _includes/figures/, or leave out
+#   figure         shown when a visitor clicks "Figure": the name of a file in _includes/figures/
 
 working_papers:
   - id: credit-limits

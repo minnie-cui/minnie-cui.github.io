@@ -1,6 +1,6 @@
 /*******************************************************************************
  * The look of the home, research, CV and news pages: headings, lists with dates,
- * buttons, papers, and the small figures next to them.
+ * buttons, papers, and their small figures.
  ******************************************************************************/
 
 :root {
@@ -155,16 +155,6 @@ a.site-button,
 .paper {
   margin-bottom: 1.75rem;
   scroll-margin-top: 75px; // the fixed menu would cover the top of a linked paper
-
-  &.has-figure {
-    display: grid;
-    align-items: start;
-    gap: 1.25rem 2.25rem;
-
-    @media (min-width: 768px) {
-      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-    }
-  }
 }
 
 .paper-title {
@@ -205,10 +195,15 @@ a.site-button,
     color: var(--global-bg-color);
   }
 
-  p,
-  ul {
+  > p,
+  > ul,
+  > .fig {
     max-width: 46rem; // longer lines are hard to read
     margin: 0.25rem 0 0.5rem;
+  }
+
+  > .fig {
+    max-width: 28rem;
   }
 
   ul {
@@ -238,7 +233,6 @@ a.site-button,
 // Figures
 
 .fig {
-  margin: 0;
   padding: 0.9rem 1rem;
   border-radius: 0.25rem;
   background-color: var(--research-panel);
