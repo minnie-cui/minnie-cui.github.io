@@ -77,8 +77,9 @@ html[data-theme="dark"] {
 // Home page
 
 .opening-line {
-  font-size: 1.35rem;
-  line-height: 1.4;
+  padding-left: 1rem;
+  border-left: 3px solid var(--global-theme-color);
+  font-weight: 400;
 }
 
 .site-buttons {
@@ -339,9 +340,5 @@ footer.sticky-bottom {
     .more-info {
       font-size: min(0.85rem, 3.9vw); // the email address stays as wide as the photo
     }
-  }
-
-  .opening-line {
-    font-size: 1.2rem;
   }
 }
