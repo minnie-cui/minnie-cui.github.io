@@ -1,5 +1,6 @@
 ---
 layout: post
+title: Bank of Canada Master’s Scholarship for Women in Economics
 date: 2020-02-19 07:59:00-0400
 inline: true
 ---

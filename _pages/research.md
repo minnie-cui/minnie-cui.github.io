@@ -2,15 +2,26 @@
 layout: page
 permalink: /research/
 title: research
-description: publications in reversed chronological order
+description: Household finance and industrial organization
 nav: true
-nav_order: 2
+nav_order: 1
 ---
 
-#### Working Papers
+<!-- The papers themselves are in _data/papers.yml -->
 
+<h2>working papers</h2>
 
-**Adverse Selection and Learning in Consumer Credit Markets** (joint with [Charles R. Smith](https://charles-r-smith.github.io/))<!--&ensp;//&ensp;[Paper](https://minniehcui.github.io/assets/pdf/cl.pdf)-->
+{% for paper in site.data.papers.working_papers %}
+{% include paper.liquid paper=paper %}
+{% endfor %}
 
-<p style="text-align: justify;"><b>Abstract:</b> This paper highlights a trade-off in credit markets between regulatory safeguards for informed consent and the informational frictions they can amplify. In our empirical setting, we find that requiring lenders to garner explicit consent prior to raising clients' credit limits induces adverse selection. We find disproportionately higher take-up among riskier borrowers, as measured by increased utilization, delinquency, and charge-offs, which worsens the risk profile of accounts that receive a credit limit increase. In response to the policy, we find that lenders decreased the size of credit limit increases, yet simultaneously gave more frequent limit increases. We develop a model of lender credit limit provision to study the role of adverse selection and learning. We show that learning from acceptance decisions can rationalize lenders' increased frequency of credit limit increases, while adverse selection can rationalize the decline in the size of credit limit increases.</p>
+<h2 class="research-section">data</h2>
 
+<ul class="paper-list">
+  <li>
+    <a href="https://github.com/minnzc/Canada_Daily_Climate"><b>Canadian Daily Climate</b></a> (2021–2022). Daily temperature, precipitation, and wind by census division and subdivision.
+  </li>
+  <li>
+    <a href="https://mhcui.shinyapps.io/Canada_COVID/"><b>Canada COVID-19 Dashboard</b></a> (2020–2022). Cases, vaccinations, government response, and economic impact. The data end in August 2022.
+  </li>
+</ul>

@@ -1,72 +1,130 @@
-- title: General Information
-  type: map
+# The CV page is built from this file. Section types are explained in _includes/cv/.
+# "url" links a title and "institution_url" links the line below it.
+
+- title: Fields
+  type: list
   contents:
-    - name: Full Name
-      value: Minnie Cui
-    - name: Languages
-      value: English, Mandarin, French, German
+    - Household finance
+    - Industrial organization
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD, Joint Economics & Finance
-      institution: University of Wisconsin-Madison
-      year: 2022-Pres.
-    - title: MS, Economics
-      institution: University of Wisconsin-Madison
-      year: 2022-2024
-    - title: MS, Data Science
+    - title: Ph.D., Joint Program in Economics and Finance
+      institution: University of Wisconsin–Madison
+      year: 2022–present
+    - title: M.S., Economics
+      institution: University of Wisconsin–Madison
+      year: 2022–2024
+    - title: M.S., Data Science
       institution: University of Texas at Austin
-      year: 2021-2022
-    - title: BA Hons., Economics
+      year: 2021–2022
+    - title: B.A. (Hons.), Economics
       institution: University of Toronto
-      year: 2014-2018
+      year: 2014–2018
+
+- title: Working papers
+  type: list
+  contents:
+    - <a href="/research/#credit-limits">Adverse Selection and Learning in Consumer Credit Markets</a>, with Charles R. Smith. Submitted.
+    - '<a href="/research/#chasing-losses">When Losing Raises the Stakes: Evidence from Online Sports Betting</a>'
+    - '<a href="/research/#local-randomization">Aggregating Local Randomization: Formula Instruments for Cumulative State Variables</a>, with Jakob R. Juergens'
+
+- title: Fellowships and awards
+  type: time_table
+  contents:
+    - title: Christensen Dissertation Fellowship
+      institution: University of Wisconsin–Madison
+      year: 2027
+    - title: Brattle Group Ph.D. Candidate Award for Outstanding Research
+      url: https://westernfinance.org/wp-content/uploads/2026.pdf#page=13
+      institution: Western Finance Association
+      year: 2026
+    - title: Young Scholars Best Paper Award
+      institution: Georgia Tech–Atlanta Fed Household Finance Conference
+      institution_url: https://www.scheller.gatech.edu/events/household-finance-conference/files/2026-household-finance-conference-agenda.pdf#page=4
+      year: 2026
+    - title: Best Third Year Finance Research Paper Scholarship
+      institution: University of Wisconsin–Madison
+      year: 2025
+    - title: Juli Plant Grainger Summer Research Fellowship
+      url: https://econ.wisc.edu/jpgi/graduate-fellowships/
+      institution: University of Wisconsin–Madison
+      year: 2024, 2025
+    - title: Doctoral Fellowship
+      url: https://sshrc-crsh.canada.ca/results-resultats/recipients-recipiendaires/2021/cgs_doctoral-besc_doctorat-eng.aspx
+      institution: Social Sciences and Humanities Research Council of Canada
+      year: 2022–2026
+    - title: Graduate School Fellowship
+      institution: University of Wisconsin–Madison
+      year: 2022, 2028
+    - title: Women in Economics Scholarship
+      url: https://www.bankofcanada.ca/2020/02/bank-canada-announces-scholarship-recipients/
+      institution: Bank of Canada
+      year: 2020
+    - title: Best Undergraduate Paper
+      url: https://www.economics.ca/undergraduate-poster-sessions-award-bank-of-canada-cea
+      institution: Canadian Economics Association
+      year: 2018
+
+- title: Presentations
+  type: time_table
+  contents:
+    - year: 2026
+      items:
+        - Georgia Tech–Atlanta Fed Household Finance Conference
+        - Canadian Economics Association Annual Conference
+        - SKEMA Conference on the Industrial Organization of Financial Markets
+        - Western Finance Association Conference (presented by coauthor)
+        - Bank of Canada
+        - CEAR-RSI Household Finance Workshop
+    - year: 2022
+      items:
+        - BIS-IFC Data Science in Central Banking
+    - year: 2021
+      items:
+        - ISEAPA North American Productivity Workshop
+    - year: 2018
+      items:
+        - Canadian Economics Association Annual Conference
+
+- title: Teaching
+  type: time_table
+  contents:
+    - title: Finance, Investment and Banking
+      institution: University of Wisconsin–Madison
+      year: 2026
+    - title: Data Analytics for Economics
+      institution: University of Wisconsin–Madison
+      year: 2024
+    - title: Data Analytics for Economists (graduate)
+      institution: University of Wisconsin–Madison
+      year: 2023
 
 - title: Experience
   type: time_table
   contents:
-    - title: Research Assistant to Prof. Jean-François Houde 
-      institution: Unviersity of Wisconsin-Madison
-      year: 2024-Pres.
-      
-    - title: External Academic Consultant 
-      institution: Bank of Canada
-      year: 2022-Pres.
-
+    - title: Research Assistant to Prof. Jean-François Houde
+      institution: University of Wisconsin–Madison
+      year: 2024–present
+    - title: External Academic Consultant
+      institution: Bank of Canada, Economic and Financial Research Department
+      year: 2022–present
     - title: Analyst
-      institution: Bank of Canada
-      year: 2021-2022
-
+      institution: Bank of Canada, Economic and Financial Research Department
+      year: 2021–2022
     - title: Research Assistant
-      institution: Bank of Canada
-      year: 2018-2021
+      institution: Bank of Canada, Economic and Financial Research Department
+      year: 2018–2021
 
-- title: Awards
-  type: time_table
+- title: Skills and languages
+  type: map
   contents:
-    - year: 2026
-      items:
-        - Western Finance Association The Brattle Group PhD Candidate Award For Outstanding Research
-    - year: 2026
-      items:
-        - Georgia Tech–Atlanta Fed Household Finance Conference Young Scholars Best Paper Award
-    - year: 2025
-      items:
-        - University of Wisconsin-Madison Best Third Year Finance Research Paper Scholarship
-    - year: 2024, 2025
-      items:
-        - University of Wisconsin-Madison Juli Plant Grainger Summer Research Fellowship
-    - year: 2022-2026
-      items:
-        - SSHRC Doctoral Fellowship
-    - year: 2020
-      items:
-        - Bank of Canada Women in Economics Scholarship
-    - year: 2019
-      items: 
-        - Canadian Economics Association Best Undergraduate Paper
-    - year: 2017
-      items: 
-        - University of Toronto President Scholar Program Scholarship
-
-
+    - name: Coding
+      value: Python, Julia, Stata, Matlab, R
+    - name: Computing
+      value: Azure, AWS, Slurm-based HPCs
+    - name: Data
+      value: Web-scraping, modeling, simulation
+    - name: Languages
+      value: English (native), Mandarin (native), French (fluent), German (beginner)

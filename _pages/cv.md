@@ -3,9 +3,9 @@ layout: cv
 permalink: /cv/
 title: cv
 nav: true
-nav_order: 1
+nav_order: 2
 cv_pdf: cv.pdf # you can also use external links here
-description: Last updated June 2026
+description: Last updated December 2026
 toc:
   sidebar: left
 ---

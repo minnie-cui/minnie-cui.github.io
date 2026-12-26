@@ -1,0 +1,73 @@
+# Every paper on the research page is listed here, in the order it appears.
+#
+#   abstract   shown when a visitor clicks "Abstract" (same text as the long CV)
+#   awards     shown when a visitor clicks "Awards"
+#   talks      shown when a visitor clicks "Talks in ..." (the year is talks_year)
+#   paper_url  leave empty until the paper is ready to share. Once it is filled in,
+#              a "Read the paper" button appears.
+#   figure     name of a file in _includes/figures/, or leave out
+
+working_papers:
+  - id: credit-limits
+    title: Adverse Selection and Learning in Consumer Credit Markets
+    coauthors:
+      - name: Charles R. Smith
+        url: https://charles-r-smith.github.io/
+    status: Submitted
+    paper_url:
+    awards:
+      - Young Scholars Best Paper Award, <a href="https://www.scheller.gatech.edu/events/household-finance-conference/files/2026-household-finance-conference-agenda.pdf#page=4">Georgia Tech–Atlanta Fed Household Finance Conference</a>, 2026
+      - <a href="https://westernfinance.org/wp-content/uploads/2026.pdf#page=13">Brattle Group Ph.D. Candidate Awards for Outstanding Research</a>, Western Finance Association, 2026
+    talks:
+      - Georgia Tech–Atlanta Fed Household Finance Conference
+      - Canadian Economics Association Annual Conference
+      - SKEMA Conference on the Industrial Organization of Financial Markets
+      - Western Finance Association Conference (presented by coauthor)
+      - CEAR-RSI Household Finance Workshop
+    talks_year: 2026
+    abstract: >-
+      We study the trade-off between consent-based regulatory safeguards and the informational
+      frictions they can amplify in credit markets. We find that requiring lenders to obtain explicit
+      consent before raising borrower credit limits induces adverse selection. Borrowers who accept are
+      ex post riskier than those whose increases are applied without consent, with higher past-due,
+      delinquent, and charged-off balances. Compliant lenders reduced the size of increases but
+      increased their frequency, which is inconsistent with static models of adverse selection. A
+      simple model of credit provision shows that adverse selection and lender learning are essential
+      to rationalize both patterns.
+
+  - id: chasing-losses
+    title: "When Losing Raises the Stakes: Evidence from Online Sports Betting"
+    paper_url:
+    abstract: >-
+      The rapid growth of online gambling, prediction markets, and retail trading has raised concerns
+      about financial distress among problem gamblers. Targeting policies to those most at risk is
+      difficult because they rarely seek help. Platform data can identify at-risk bettors using data on
+      their choices without relying on self-reported diagnoses. In this paper, I study loss-chasing,
+      the escalation of betting after losses and an early-stage diagnostic criterion for gambling
+      disorder, using entries in Daily Fantasy Sports betting contests. Platforms pay prizes in
+      discrete tiers, so nearly identically scoring bets can earn sharply different payouts. I use
+      these discontinuities in prize tiers to estimate the causal effect of losses on subsequent
+      betting. Entrants who fall just short of a higher prize tier wager, on average, $731 more the
+      following week, 3.2 times the mean at the threshold. The effect rises monotonically with prior
+      gross losses, from $2 in the bottom quartile to $2,793 in the top.
+    figure: chasing-losses.liquid
+
+  - id: local-randomization
+    title: "Aggregating Local Randomization: Formula Instruments for Cumulative State Variables"
+    coauthors:
+      - name: Jakob R. Juergens
+        url: https://jakobjuergens.com/
+    paper_url:
+    abstract: >-
+      We study how to identify the effects of endogenous state variables on individual decisions that
+      may impact the evolution of the state itself. Our motivating design uses quasi-random assignment
+      within narrow windows around many thresholds that define natural experiments. Aggregating these
+      plausibly exogenous state changes at the individual level, we construct a formula instrument for
+      the endogenous state. This allows us to use the established theory of formula instruments in a
+      number of economically relevant contexts. Under typical formula instrument assumptions, the IV
+      estimand is a weighted average of causal responses per unit of the state variable. Under
+      additional monotonicity constraints, this allows for a convenient LATE interpretation.
+      Furthermore, with common linear effects and all relevant channels included, joint instruments
+      separate state variable and threshold-event effects when assignments move them in sufficiently
+      different combinations. We also give conditions for estimation and standard errors with repeated
+      observations and shared shocks.

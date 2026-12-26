@@ -1,0 +1,6 @@
+{%- comment -%} "with A, B and C", each linked. Pass coauthors=paper.coauthors. {%- endcomment -%}
+with
+{% for person in include.coauthors -%}
+  <a href="{{ person.url }}">{{ person.name }}</a>
+  {%- if forloop.rindex == 2 %} and {% elsif forloop.last == false %}, {% endif -%}
+{%- endfor %}

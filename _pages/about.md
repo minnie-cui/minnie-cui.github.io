@@ -2,11 +2,12 @@
 layout: about
 title: about
 permalink: /
-subtitle: <b>PhD in Economics & Finance</b> @ University of Wisconsin-Madison // Tea enthusiast
+subtitle: <b>Ph.D. Candidate in Economics and Finance</b>, University of Wisconsin–Madison<br>Household finance &middot; Industrial organization
 
 profile:
   align: right
   image: headshot.jpg
+  image_alt: Portrait of Minnie Cui
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>minnie.cui@wisc.edu</p>
@@ -18,19 +19,21 @@ social: true # includes social icons at the bottom of the page
 
 announcements:
   enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  scrollable: false # adds a vertical scroll bar if there are more than 3 news items
+  limit: 6 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
 ---
 
-Welcome! :wave:
+I study how the design and regulation of financial products affect consumers, from credit to online betting markets.
+{: .opening-line}
 
-I am a student in the Joint PhD Program in Economics and Finance at the University of Wisconsin-Madison. My research interests are in Industrial Organization, Household Finance, and Financial Intermediation. I am a SSHRC Doctoral Fellow and a Bank of Canada External Academic Consultant. Previously, I worked as an Analyst at the Bank of Canada. I graduated from the University of Toronto in 2018 with an Honours Bachelor of Arts in Economics and from the University of Texas at Austin with a Master of Science in Data Science.
+In 2026 I received a [Brattle Group Ph.D. Candidate Award for Outstanding Research](https://westernfinance.org/wp-content/uploads/2026.pdf#page=13) from the Western Finance Association and won the Young Scholars Best Paper Award at the [Georgia Tech–Atlanta Fed Household Finance Conference](https://www.scheller.gatech.edu/events/household-finance-conference/files/2026-household-finance-conference-agenda.pdf#page=4).
 
-I am currently reading *On the Edge* by Nate Silver, and I am always looking for good book recommendations.
+Before the Ph.D., I worked at the Bank of Canada for four years, and I am still an External Academic Consultant there. My doctoral work has been supported by a fellowship from the [Social Sciences and Humanities Research Council of Canada](https://sshrc-crsh.canada.ca/results-resultats/recipients-recipiendaires/2021/cgs_doctoral-besc_doctorat-eng.aspx).
 
-For a look at my cat children, Ruth Bader Ginspurrg and Alan Purring, <a href="https://minnie-cui.github.io/assets/img/ruth_and_alan.JPG" target="_blank">click here</a>!
+<div class="site-buttons">
+  <a class="site-button" href="{{ '/research/' | relative_url }}">Research</a>
+  <a class="site-button" href="{{ '/assets/pdf/cv.pdf' | relative_url }}">CV (PDF)</a>
+</div>
