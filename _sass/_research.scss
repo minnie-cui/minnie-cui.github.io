@@ -88,7 +88,8 @@ html[data-theme="dark"] {
   margin-top: 1.25rem;
 }
 
-a.site-button {
+a.site-button,
+.paper-details summary {
   display: inline-block;
   padding: 0.4rem 1.1rem;
   border: 1px solid var(--global-theme-color);
@@ -97,7 +98,7 @@ a.site-button {
   font-weight: 400;
 
   &:hover,
-  &:focus {
+  &:focus-visible {
     background-color: var(--research-panel);
     color: var(--global-theme-color);
     text-decoration: none;
@@ -153,22 +154,59 @@ a.site-button {
   color: var(--research-muted-text);
 }
 
-.paper-details {
-  margin-bottom: 0.5rem;
+.paper-buttons {
+  margin: 0.6rem 0 -0.5rem; // evens out the space below the last row of buttons
 
+  a.site-button,
   summary {
-    color: var(--global-theme-color);
+    margin-bottom: 0.5rem;
+    padding: 0.15rem 0.75rem;
+    font-size: 0.9rem;
+  }
+}
+
+.paper-details {
+  summary {
+    list-style: none; // no triangle in front
     cursor: pointer;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+  }
+
+  &[open] summary {
+    background-color: var(--global-theme-color);
+    color: var(--global-bg-color);
   }
 
   p,
   ul {
-    margin: 0.5rem 0 0.75rem;
-    font-size: 0.95rem;
+    max-width: 46rem; // longer lines are hard to read
+    margin: 0.25rem 0 0.5rem;
   }
 
   ul {
     padding-left: 1.25rem;
+  }
+}
+
+// The buttons stay in one row, with the open text below the row. Older browsers do not
+// know this feature and show each button on its own line, above its text.
+@supports selector(::details-content) {
+  .paper-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.5rem;
+  }
+
+  .paper-details {
+    display: contents;
+
+    &::details-content {
+      flex-basis: 100%;
+      order: 1;
+    }
   }
 }
 

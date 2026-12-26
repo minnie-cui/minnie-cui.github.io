@@ -1,6 +1,7 @@
 {% comment %}
   One paper on the research page. Text comes from _data/papers.yml.
   mathjax_ignore keeps dollar amounts in the abstracts from being read as formulas.
+  Buttons with the same name take turns: opening one closes the other.
 {% endcomment %}
 {% assign paper = include.paper %}
 <article class="paper mathjax_ignore{% if paper.figure %} has-figure{% endif %}" id="{{ paper.id }}">
@@ -14,36 +15,38 @@
       </p>
     {% endif %}
 
-    {% if paper.paper_url %}
-      <p><a class="site-button" href="{{ paper.paper_url }}">Read the paper</a></p>
-    {% endif %}
+    <div class="paper-buttons">
+      {% if paper.paper_url %}
+        <a class="site-button" href="{{ paper.paper_url }}">Read the paper</a>
+      {% endif %}
 
-    <details class="paper-details">
-      <summary>Abstract</summary>
-      <p>{{ paper.abstract }}</p>
-    </details>
-
-    {% if paper.awards %}
-      <details class="paper-details">
-        <summary>Awards</summary>
-        <ul>
-          {% for award in paper.awards %}
-            <li>{{ award }}</li>
-          {% endfor %}
-        </ul>
+      <details class="paper-details" name="{{ paper.id }}">
+        <summary>Abstract</summary>
+        <p>{{ paper.abstract }}</p>
       </details>
-    {% endif %}
 
-    {% if paper.talks %}
-      <details class="paper-details">
-        <summary>Talks in {{ paper.talks_year }}</summary>
-        <ul>
-          {% for talk in paper.talks %}
-            <li>{{ talk }}</li>
-          {% endfor %}
-        </ul>
-      </details>
-    {% endif %}
+      {% if paper.awards %}
+        <details class="paper-details" name="{{ paper.id }}">
+          <summary>Awards</summary>
+          <ul>
+            {% for award in paper.awards %}
+              <li>{{ award }}</li>
+            {% endfor %}
+          </ul>
+        </details>
+      {% endif %}
+
+      {% if paper.talks %}
+        <details class="paper-details" name="{{ paper.id }}">
+          <summary>Talks in {{ paper.talks_year }}</summary>
+          <ul>
+            {% for talk in paper.talks %}
+              <li>{{ talk }}</li>
+            {% endfor %}
+          </ul>
+        </details>
+      {% endif %}
+    </div>
   </div>
 
   {% if paper.figure %}
