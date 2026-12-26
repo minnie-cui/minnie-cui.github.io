@@ -169,6 +169,14 @@ a.site-button,
   color: var(--research-muted-text);
 }
 
+.paper-list {
+  padding-left: 1.25rem;
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+}
+
 .paper-buttons {
   margin: 0.6rem 0 -0.5rem; // evens out the space below the last row of buttons
 
