@@ -1,4 +1,7 @@
 {% capture footer_contents %}
+  {% if site.data.socials.email and page.permalink != '/' %}
+    <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a><br>
+  {% endif %}
   &copy; Copyright {{ site.time | date: '%Y' }}
   {{ site.first_name }}
   {{ site.middle_name }}
