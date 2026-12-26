@@ -1,5 +1,10 @@
-# The CV page is built from this file. Section types are explained in _includes/cv/.
-# "url" links a title and "institution_url" links the line below it.
+# The CV page is built from this file. Types of section:
+#
+#   list        one line per entry
+#   map         a name in the left column and its value beside it
+#   time_table  a year in the left column. Beside it a title and institution, or a list of
+#               items. "url" links the title and "institution_url" links the institution.
+#   papers      a list from papers.yml, so papers only need changing there
 
 - title: Fields
   type: list
@@ -24,11 +29,8 @@
       year: 2014–2018
 
 - title: Working papers
-  type: list
-  contents:
-    - <a href="/research/#credit-limits">Adverse Selection and Learning in Consumer Credit Markets</a>, with Charles R. Smith. Submitted.
-    - '<a href="/research/#chasing-losses">When Losing Raises the Stakes: Evidence from Online Sports Betting</a>'
-    - '<a href="/research/#local-randomization">Aggregating Local Randomization: Formula Instruments for Cumulative State Variables</a>, with Jakob R. Juergens'
+  type: papers
+  contents: working_papers
 
 - title: Fellowships and awards
   type: time_table

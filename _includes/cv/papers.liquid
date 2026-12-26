@@ -1,0 +1,21 @@
+{% comment %} Papers from _data/papers.yml, so that this page and the research page always agree. {% endcomment %}
+<ul class="plain-list" role="list">
+  {% for paper in site.data.papers[entry.contents] %}
+    <li>
+      <div class="entry-title">
+        {%- if paper.id -%}
+          <a href="{{ '/research/' | relative_url }}#{{ paper.id }}">{{ paper.title }}</a>
+        {%- else -%}
+          {{ paper.title }}
+        {%- endif -%}
+      </div>
+      {% if paper.coauthors or paper.status %}
+        <div>
+          {% if paper.coauthors %}{% include coauthors.liquid coauthors=paper.coauthors %}{% endif %}
+          {% if paper.coauthors and paper.status %}&middot;{% endif %}
+          {{ paper.status }}
+        </div>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
