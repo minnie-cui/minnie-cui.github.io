@@ -1,6 +1,6 @@
 /*******************************************************************************
- * Home page and research page: opening line, buttons, papers, and the small
- * figures next to them.
+ * The look of the home, research, CV and news pages: headings, lists with dates,
+ * buttons, papers, and the small figures next to them.
  ******************************************************************************/
 
 :root {
@@ -14,6 +14,47 @@ html[data-theme="dark"] {
   --research-muted-mark: #7d7d7d;
   --research-panel: rgba(255, 255, 255, 0.05);
 }
+
+// Headings
+
+// Lists with a date in front (news, CV), and lists without one (CV)
+
+.dated-list,
+.plain-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin-bottom: 0.9rem;
+  }
+}
+
+.dated-list li {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 0 1rem;
+
+  .date {
+    color: var(--research-muted-text);
+  }
+}
+
+.entry-title {
+  font-weight: 500;
+}
+
+.entry-item + .entry-item {
+  margin-top: 0.3rem;
+}
+
+@media (max-width: 575.98px) {
+  .dated-list li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+// CV page
 
 // Home page
 
@@ -84,6 +125,14 @@ a.site-button {
   line-height: 1.3;
 }
 
+.paper-list {
+  padding-left: 1.25rem;
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+}
+
 .paper-meta {
   margin: -0.45rem 0 0.75rem; // closer to the title than to the buttons
   color: var(--research-muted-text);
@@ -105,14 +154,6 @@ a.site-button {
 
   ul {
     padding-left: 1.25rem;
-  }
-}
-
-.paper-list {
-  padding-left: 1.25rem;
-
-  li {
-    margin-bottom: 0.5rem;
   }
 }
 
@@ -178,6 +219,8 @@ a.site-button {
     background-color: var(--research-muted-mark);
   }
 }
+
+// Menu and footer
 
 // Phones: a smaller photo beside the opening line, so the text is on the first screen
 
