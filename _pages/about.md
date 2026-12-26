@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: <b>Ph.D. Candidate in Economics and Finance</b>, University of <span class="text-nowrap">Wisconsin–Madison</span><br>Household finance and industrial organization
+subtitle: <b>Ph.D. Candidate in Economics and Finance</b>, University of <span class="text-nowrap">Wisconsin–Madison</span><br>Household finance<span class="d-none d-sm-inline"> &middot; </span><span class="d-block d-sm-inline">Industrial organization</span>
 
 profile:
   align: right

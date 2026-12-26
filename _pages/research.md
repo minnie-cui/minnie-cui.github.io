@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: Research
-description: Household finance and industrial organization
+description: Household finance · Industrial organization
 nav: true
 nav_order: 1
 ---

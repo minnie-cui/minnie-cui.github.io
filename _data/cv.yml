@@ -9,8 +9,7 @@
 - title: Fields
   type: list
   contents:
-    - Household finance
-    - Industrial organization
+    - Household finance · Industrial organization
 
 - title: Education
   type: time_table
