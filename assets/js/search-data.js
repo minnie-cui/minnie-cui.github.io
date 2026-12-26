@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
+        },{id: "nav-cats",
+          title: "Cats",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cats/";
+          },
         },{id: "news-i-received-the-canadian-economics-association-best-undergraduate-paper-award",
           title: 'I received the Canadian Economics Association Best Undergraduate Paper Award!',
           description: "",
