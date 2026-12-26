@@ -102,6 +102,7 @@ ninja.data = [
   {%- endfor -%}
   {%- if site.socials_in_search -%}
     {%- for social in site.data.socials -%}
+      {%- if social[0] == 'cv_pdf' -%}{%- continue -%}{%- endif -%}{%- comment -%} the CV page is already in the list {%- endcomment -%}
       {%- case social[0] -%}
         {%- when "acm_id" -%}
           {%- assign social_id = "social-acm" -%}

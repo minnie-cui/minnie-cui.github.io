@@ -35,5 +35,5 @@ Before the PhD, I worked at the Bank of Canada for four years, and I am still an
 
 <div class="site-buttons">
   <a class="site-button" href="{{ '/research/' | relative_url }}">Research</a>
-  <a class="site-button" href="{{ '/assets/pdf/cv.pdf' | relative_url }}">CV (PDF)</a>
+  <a class="site-button" href="{{ '/cv/' | relative_url }}">CV</a>
 </div>
