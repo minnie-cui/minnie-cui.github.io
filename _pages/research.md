@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /research/
-title: research
+title: Research
 description: Household finance and industrial organization
 nav: true
 nav_order: 1
@@ -9,13 +9,13 @@ nav_order: 1
 
 <!-- The papers themselves are in _data/papers.yml -->
 
-<h2>working papers</h2>
+<h2>Working papers</h2>
 
 {% for paper in site.data.papers.working_papers %}
 {% include paper.liquid paper=paper %}
 {% endfor %}
 
-<h2 class="research-section">data</h2>
+<h2>Data</h2>
 
 <ul class="paper-list">
   <li>

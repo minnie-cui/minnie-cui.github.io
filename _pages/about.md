@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: <b>Ph.D. Candidate in Economics and Finance</b>, University of <span class="text-nowrap">Wisconsin–Madison</span><br>Household finance &middot; Industrial organization
 
