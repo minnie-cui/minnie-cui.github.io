@@ -172,6 +172,17 @@ a.site-button,
 
     a {
       margin: 0 0.4rem;
+
+      .icon {
+        width: auto;
+        height: 1em;
+        margin: 0;
+        fill: var(--global-text-color);
+      }
+
+      &:hover .icon {
+        fill: var(--global-theme-color);
+      }
     }
   }
 
@@ -361,6 +372,17 @@ a.site-button,
   @media (max-width: 575.98px) {
     --row: 55%; // wide photos alone, upright ones in pairs
   }
+}
+
+// Icons, see _includes/icon.liquid
+
+.icon {
+  fill: currentColor;
+  vertical-align: -0.125em;
+}
+
+#light-toggle .icon {
+  display: block;
 }
 
 // Menu and footer
