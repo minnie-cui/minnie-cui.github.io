@@ -45,6 +45,11 @@ a.site-button {
   }
 }
 
+// The top of the photo lines up with the top of the letters in the line beside it
+.profile {
+  margin-top: 0.4rem;
+}
+
 // The news starts below the photo, however short the text beside it is
 .profile ~ h2 {
   clear: both;
