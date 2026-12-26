@@ -19,7 +19,7 @@ nav_order: 1
 
 <ul class="paper-list">
   <li>
-    <a href="https://github.com/minnzc/Canada_Daily_Climate"><b>Canadian Daily Climate</b></a> (2021–2022). Daily temperature, precipitation, and wind by census division and subdivision.
+    <a href="https://github.com/minnzc/Canada_Daily_Climate"><b>Canadian Daily Climate</b></a> (2018–2022). Daily temperature, precipitation, and wind by census division and subdivision.
   </li>
   <li>
     <a href="https://mhcui.shinyapps.io/Canada_COVID/"><b>Canada COVID-19 Dashboard</b></a> (2020–2022). Cases, vaccinations, government response, and economic impact. The data end in August 2022.
