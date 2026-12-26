@@ -25,3 +25,17 @@ nav_order: 1
     <a href="https://mhcui.shinyapps.io/Canada_COVID/"><b>Canada COVID-19 Dashboard</b></a> (2020–2022). Cases, vaccinations, government response, and economic impact. The data end in August 2022.
   </li>
 </ul>
+
+<script>
+  // A link that leads to one paper, such as those on the CV page, opens its abstract
+  function openLinkedPaper() {
+    var paper = document.getElementById(location.hash.slice(1));
+    var abstract = paper && paper.querySelector(".paper-details");
+    if (abstract) {
+      abstract.open = true;
+      paper.scrollIntoView();
+    }
+  }
+  window.addEventListener("hashchange", openLinkedPaper);
+  openLinkedPaper();
+</script>
